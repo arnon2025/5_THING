@@ -1,0 +1,40 @@
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.news-card {
+    padding-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+    transition: var(--transition);
+}
+
+.news-card:hover {
+    border-color: var(--primary-orange);
+}
+
+.news-date {
+    color: var(--primary-orange);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.news-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: var(--primary-blue);
+    line-height: 1.4;
+}
+
+.read-more {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+.read-more:hover {
+    color: var(--primary-orange);
+}

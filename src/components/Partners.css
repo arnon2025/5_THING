@@ -1,0 +1,39 @@
+.partners-section {
+    padding-bottom: 120px;
+}
+
+.logo-strip {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.client-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #ccc;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.logo-strip.grayscale .client-logo {
+    color: #bbb;
+}
+
+.client-logo:hover {
+    color: var(--primary-blue);
+    transition: var(--transition);
+}
+
+@media (max-width: 768px) {
+    .logo-strip {
+        gap: 30px;
+    }
+
+    .client-logo {
+        font-size: 1.1rem;
+    }
+}
